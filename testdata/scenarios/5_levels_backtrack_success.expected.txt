@@ -1,0 +1,33 @@
+[10:00:00] Player [1] registered
+[10:01:00] Player [1] entered the dungeon
+[10:02:00] Player [1] killed the monster
+[10:03:00] Player [1] killed the monster
+[10:04:00] Player [1] killed the monster
+[10:05:00] Player [1] killed the monster
+[10:06:00] Player [1] killed the monster
+[10:20:00] Player [1] went to the next floor
+[10:21:00] Player [1] killed the monster
+[10:22:00] Player [1] killed the monster
+[10:23:00] Player [1] went to the previous floor
+[10:30:00] Player [1] went to the next floor
+[10:31:00] Player [1] killed the monster
+[10:32:00] Player [1] killed the monster
+[10:33:00] Player [1] killed the monster
+[10:40:00] Player [1] went to the next floor
+[10:41:00] Player [1] killed the monster
+[10:42:00] Player [1] killed the monster
+[10:43:00] Player [1] killed the monster
+[10:44:00] Player [1] killed the monster
+[10:45:00] Player [1] killed the monster
+[10:46:00] Player [1] went to the next floor
+[10:47:00] Player [1] killed the monster
+[10:48:00] Player [1] killed the monster
+[10:49:00] Player [1] killed the monster
+[10:50:00] Player [1] killed the monster
+[10:51:00] Player [1] killed the monster
+[11:00:00] Player [1] went to the next floor
+[11:01:00] Player [1] entered the boss's floor
+[11:05:00] Player [1] killed the boss
+[11:20:00] Player [1] left the dungeon
+Final report:
+[SUCCESS] 1 [01:19:00, 00:05:15, 00:04:00] HP:100

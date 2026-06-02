@@ -1,0 +1,7 @@
+[14:00:00] Player [1] registered
+[14:10:00] Player [1] entered the dungeon
+[14:11:00] Player [1] recieved [70] of damage
+[14:12:00] Player [1] recieved [50] of damage
+[14:12:00] Player [1] is dead
+Final report:
+[FAIL] 1 [00:02:00, 00:00:00, 00:00:00] HP:0

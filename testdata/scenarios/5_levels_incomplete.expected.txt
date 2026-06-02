@@ -1,0 +1,11 @@
+[10:00:00] Player [1] registered
+[10:01:00] Player [1] entered the dungeon
+[10:02:00] Player [1] killed the monster
+[10:03:00] Player [1] killed the monster
+[10:04:00] Player [1] killed the monster
+[10:05:00] Player [1] killed the monster
+[10:06:00] Player [1] makes imposible move [4]
+[10:07:00] Player [1] makes imposible move [7]
+[10:08:00] Player [1] left the dungeon
+Final report:
+[FAIL] 1 [00:07:00, 00:00:00, 00:00:00] HP:100

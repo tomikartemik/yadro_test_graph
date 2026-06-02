@@ -1,0 +1,10 @@
+[14:00:00] Player [1] registered
+[14:10:00] Player [1] entered the dungeon
+[14:12:00] Player [1] killed the monster
+[14:15:00] Player [1] killed the monster
+[14:16:00] Player [1] went to the next floor
+[14:17:00] Player [1] entered the boss's floor
+[14:22:00] Player [1] killed the boss
+[14:25:00] Player [1] left the dungeon
+Final report:
+[SUCCESS] 1 [00:15:00, 00:05:00, 00:05:00] HP:100

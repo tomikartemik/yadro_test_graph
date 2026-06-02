@@ -1,0 +1,8 @@
+[14:00:00] Player [1] registered
+[14:10:00] Player [1] entered the dungeon
+[14:11:00] Player [1] recieved [30] of damage
+[14:12:00] Player [1] has restored [80] of health
+[14:13:00] Player [1] recieved [40] of damage
+[14:15:00] Player [1] left the dungeon
+Final report:
+[FAIL] 1 [00:05:00, 00:00:00, 00:00:00] HP:60

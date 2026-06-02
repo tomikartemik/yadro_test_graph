@@ -1,0 +1,9 @@
+.DS_Store
+
+/bin/
+/dist/
+/tmp/
+
+*.out
+*.test
+coverage.out

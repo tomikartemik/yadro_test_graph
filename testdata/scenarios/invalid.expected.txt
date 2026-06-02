@@ -1,0 +1,10 @@
+[14:00:00] Player [1] registered
+[14:04:59] Player [1] makes imposible move [2]
+[14:10:00] Player [2] is disqualified
+[14:10:00] Player [1] entered the dungeon
+[14:11:00] Player [1] makes imposible move [7]
+[14:12:00] Player [1] makes imposible move [4]
+[14:13:00] Player [1] makes imposible move [99]
+Final report:
+[FAIL] 1 [01:55:00, 00:00:00, 00:00:00] HP:100
+[DISQUAL] 2 [00:00:00, 00:00:00, 00:00:00] HP:100
